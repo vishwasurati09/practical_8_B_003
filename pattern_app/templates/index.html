@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pattern Generator</title>
+</head>
+<body>
+
+<h2>Pattern Generator</h2>
+
+<form method="POST">
+    Symbol: <input type="text" name="symbol" required><br><br>
+    Rows: <input type="number" name="rows" required><br><br>
+    <button type="submit">Generate</button>
+</form>
+
+{% if half %}
+<h3>Half Pyramid:</h3>
+<pre>
+{% for line in half %}
+{{ line }}
+{% endfor %}
+</pre>
+
+<h3>Full Pyramid:</h3>
+<pre>
+{% for line in full %}
+{{ line }}
+{% endfor %}
+</pre>
+{% endif %}
+
+</body>
+</html>
